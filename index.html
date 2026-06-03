@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dharshan | Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="logo">Dharshan</div>
+            <div class="navbar-right">
+                <div class="menu">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <p class="hero-tag">Portfolio</p>
+            <h1>Hi, I'm <span id="typewriter">Dharshan</span></h1>
+            <p class="hero-sub">Aspiring Data Scientist — building intelligent systems with Python, ML & deep learning.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-filled" onclick="document.getElementById('projects').scrollIntoView()">View Projects</button>
+                <a href="resume.pdf" class="btn" download>Download Resume</a>
+            </div>
+        </section>
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+            <div class="about-content">
+                <h2>About <span style="color:var(--accent)">Me</span></h2>
+                <div class="section-line"></div>
+                <p>I am a pre-final year B.Tech student specializing in Artificial Intelligence and Data Science at Sri Krishna College of Technology, Coimbatore, with a CGPA of 7.3. Skilled in Python, machine learning, data analysis, and SQL with hands-on experience in ML models and chatbot development. I am a fresher seeking internship opportunities with a strong passion for AI and data-driven systems.</p>
+                <div class="about-tags">
+                    <span>B.Tech AI & DS</span>
+                    <span>Pre-Final Year</span>
+                    <span>CGPA 7.3</span>
+                    <span>Internship Seeker</span>
+                    <span>Freelancer</span>
+                </div>
+            </div>
+        </section>
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills">
+            <h2 class="section-title">My <span>Skills</span></h2>
+            <div class="section-line"></div>
+            
+            <div class="skill-category">
+                <h3>Programming Languages</h3>
+                <div class="skills-container">
+                    <div class="skill-box">
+                        <i class="fab fa-java"></i>
+                        <span>Java</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="75"></div>
+                            <span class="percentage">75%</span>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="80"></div>
+                            <span class="percentage">80%</span>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <i class="fas fa-code"></i>
+                        <span>C++</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="70"></div>
+                            <span class="percentage">70%</span>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <i class="fab fa-js-square"></i>
+                        <span>JavaScript</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="65"></div>
+                            <span class="percentage">65%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Web Technologies</h3>
+                <div class="skills-container">
+                    <div class="skill-box">
+                        <i class="fab fa-html5"></i>
+                        <span>HTML</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="85"></div>
+                            <span class="percentage">85%</span>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <i class="fab fa-css3-alt"></i>
+                        <span>CSS</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="80"></div>
+                            <span class="percentage">80%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Databases</h3>
+                <div class="skills-container">
+                    <div class="skill-box">
+                        <i class="fas fa-database"></i>
+                        <span>SQL</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="70"></div>
+                            <span class="percentage">70%</span>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <i class="fas fa-leaf"></i>
+                        <span>MongoDB</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="60"></div>
+                            <span class="percentage">60%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Tools & Technologies</h3>
+                <div class="skills-container">
+                    <div class="skill-box">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git & GitHub</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="70"></div>
+                            <span class="percentage">70%</span>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <i class="fas fa-code"></i>
+                        <span>VS Code</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="90"></div>
+                            <span class="percentage">90%</span>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <i class="fab fa-windows"></i>
+                        <span>Windows</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="95"></div>
+                            <span class="percentage">95%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            <div class="section-line"></div>
+            <div class="project-cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3>Spam Email Detection System</h3>
+                    <p>Built a machine learning model to classify emails as spam or legitimate using text preprocessing, NLP techniques, TF-IDF and Bag of Words feature extraction.</p>
+                    <div class="card-tags">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>NLP</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>AI Crop Recommendation</h3>
+                    <p>Built a predictive ML model using soil and environmental features to suggest suitable crops, enabling data-driven decision-making for agricultural optimization.</p>
+                    <div class="card-tags">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Network Intrusion Detection System</h3>
+                    <p>Developed a deep learning-based intrusion detection system with anomaly-based threat detection and Explainable AI (XAI) for interpretable cybersecurity decisions.</p>
+                    <div class="card-tags">
+                        <span>Python</span>
+                        <span>Deep Learning</span>
+                        <span>XAI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="section-line"></div>
+            <div class="contact-box">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>dharahan2006@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 93456 38668</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Coimbatore, Tamil Nadu</span>
+                </div>
+                <div class="contact-links">
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://leetcode.com" target="_blank"><i class="fas fa-code"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </section>
+        <script>
+            function toggleTheme() {
+                document.body.classList.toggle('light');
+                const btn = document.querySelector('.theme-btn');
+                btn.textContent = document.body.classList.contains('light') ? '☀️' : '🌙';
+            }
+
+            // Animate progress bars on page load
+            document.addEventListener('DOMContentLoaded', function() {
+                const progressBars = document.querySelectorAll('.progress');
+                progressBars.forEach(bar => {
+                    const width = bar.getAttribute('data-width');
+                    bar.style.setProperty('--progress-width', width + '%');
+                    setTimeout(() => {
+                        bar.style.width = width + '%';
+                    }, 500);
+                });
+                
+                // Typewriter effect
+                const typewriter = document.getElementById('typewriter');
+                const text = 'Dharshan';
+                typewriter.textContent = '';
+                
+                let i = 0;
+                function type() {
+                    if (i < text.length) {
+                        typewriter.textContent += text.charAt(i);
+                        i++;
+                        setTimeout(type, 150);
+                    }
+                }
+                
+                setTimeout(type, 1000);
+            });
+        </script>
+    </body>
+</html>
